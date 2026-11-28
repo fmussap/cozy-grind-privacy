@@ -1,6 +1,6 @@
 # Terms of Service — Cozy Grind: Cafe Barista
 
-**Last updated:** November 6, 2026
+**Last updated:** November 28, 2026
 
 These Terms of Service ("Terms") apply to your use of Cozy Grind: Cafe Barista ("the App"). The App is published by AFnextgames, based in Ireland ("we", "us"). By downloading or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -17,20 +17,27 @@ You agree not to:
 
 ## 2. Coins, skips and other virtual items
 
-The App contains virtual items and progress, such as coins, stock, machines, courses, places, free skips and stamp-card rewards. They are earned by playing.
+The App contains virtual items and progress, such as coins, stock, machines, courses, places, free skips and stamp-card rewards. Most are earned by playing; some can also be bought in the App's shop, the Boutique.
 
 - Virtual items have **no real-world value**. They cannot be exchanged for money, transferred or sold, and they can only be used inside the App.
 - You get a licence to use virtual items in the App; you do not own them.
 - Courses, machine deliveries and moves to a new place run in real time, whether or not you are playing. Optional rewarded ads and free skips can shorten them as described in the App.
+- Items bought in the Boutique, and what they give you, are part of your progress. They are saved like the rest of your progress (see section 4).
 - We may change how virtual items work or are balanced, for example to fix a bug or improve the game. We will not take away a one-time purchase unless it is refunded or reversed.
 
 ## 3. Purchases
 
-- When in-app purchases are offered, they are made through **Google Play** and processed by Google under Google's terms. We never see or store your payment details.
-- Prices are shown in the App and on Google Play before you buy.
-- **Remove Ads**, when offered, removes the full-screen ads between in-game days. Optional rewarded ads (for example, watching an ad to shorten a course) stay available, because you choose to watch them.
+- In-app purchases are made through **Google Play** and processed by Google under Google's terms. We never see or store your payment details.
+- Prices are shown in the App and on Google Play before you buy. The App shows each item's description before you buy it, including how long it lasts.
+- **Kinds of items.** The Boutique sells:
+  - **items you keep**, such as machine looks, cup collections and place designs (Four Seasons, Festival Night), and the Opening Week Kit. They stay yours and can be switched on or off where the App allows;
+  - **items you use**, such as free skips, Busy Season, a Week of Gifts and a Tip Jar payout. They are used up as described in the App;
+  - **the Barista Pass**, a one-time purchase that runs for 30 days from when you buy it and then ends. It **never renews and is not a subscription**: you are never charged again unless you buy it again. Rewards you have collected stay yours after it ends.
+- No item is random: every item gives exactly what its description says.
+- Machine looks only change how a machine looks, except where the App says otherwise (owning the whole Vintage Collection adds 5% to tips).
 - Because the App delivers digital content immediately, by buying you ask us to deliver it straight away and you acknowledge that you lose the right to withdraw from the purchase once it is delivered, as permitted by EU consumer law. This does not affect your statutory rights if the content is faulty.
 - Refund requests are handled by Google Play under its [refund policies](https://support.google.com/googleplay/answer/2479637). If a purchase is refunded or reversed, the items it granted may be removed.
+- If a purchase does not arrive, use **Restore purchases** in the Boutique, or contact us.
 
 ## 4. Your progress
 
@@ -38,11 +45,12 @@ Your progress is saved on your device. If you sign in with **Google Play Games**
 
 - **If you do not sign in and you uninstall the App, clear its data or change phones, your progress is lost** and cannot be recovered by us.
 - If you sign in, your progress is restored from your Google Play Games account when you sign in again with the same account. Google Play Games is a Google service; we cannot recover progress that was never saved there or that you deleted from it.
-- **One-time purchases** are tied to your Google Play account and are restored when you reinstall the App with the same Google account.
+- **Items you keep** are tied to your Google Play account and are restored (with **Restore purchases** in the Boutique) when you reinstall the App with the same Google account.
+- **Items you use** and the Barista Pass's progress are saved as part of your progress. If you do not sign in to Google Play Games and you lose your progress, what they gave you is lost with it.
 
 ## 5. Advertising
 
-The App is free to play and shows ads served by Google AdMob. How ads use data, and how to change your ad choices, is explained in our [Privacy Policy](https://afnextgames.com/cozy-grind-privacy/).
+The App is free to play. It shows **rewarded video ads only**, served by Google AdMob: an ad plays only when you choose to watch one in exchange for a reward described in the App (for example, shortening a wait). Some rewards have a daily limit, and a reward is given only when the ad finishes. How ads use data, and how to change your ad choices, is explained in our [Privacy Policy](https://afnextgames.com/cozy-grind-privacy/).
 
 ## 6. Privacy
 

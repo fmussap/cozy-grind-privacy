@@ -1,43 +1,45 @@
 # Privacy Policy — Cozy Grind: Cafe Barista
 
-**Last updated:** November 6, 2026
+**Last updated:** November 28, 2026
 
-This Privacy Policy describes how Cozy Grind: Cafe Barista ("the App", "we", "us") handles information when you use the App. The App is published by AFnextgames, based in Ireland.
+This Privacy Policy describes how Cozy Grind: Cafe Barista ("the App", "we", "us") handles information when you use the App. The App is published by AFnextgames, based in Ireland, which is responsible for the App's handling of your data.
 
 ## Summary
 
-The App does not ask you to create an account with us and we do not run any servers of our own. Your progress (coins, places, machines, courses, stock and settings) is saved on your device. If you sign in with **Google Play Games**, a copy of your progress is also saved in your Google Play Games account so you can continue on another device. The App uses Google services, described below, that may collect limited technical data, including for advertising.
+The App does not ask you to create an account with us and we do not run any servers of our own. Your progress (coins, places, machines, courses, stock, purchases and settings) is saved on your device. If you sign in with **Google Play Games**, a copy of your progress is also saved in your Google Play Games account so you can continue on another device. The App uses Google services, described below, that may collect limited technical data, including for advertising.
 
 ## Information We Collect and How It Is Used
 
 | Data | Collected by | Purpose | Stored where |
 |---|---|---|---|
-| Game progress (coins, day, place, machines, courses, stock, recipes, stamp card, settings) | The App | To save your progress between sessions | On your device |
+| Game progress (coins, day, place, machines, courses, stock, recipes, stamp card, Boutique items, settings) | The App | To save your progress between sessions | On your device |
 | A copy of your game progress, your Play Games player ID and display name | Google Play Games Services (only if you sign in) | To sign you in and to sync your progress across your devices (cloud save) | Your Google Play Games account on Google's servers |
 | Advertising ID, device information, IP address, ad interactions | Google AdMob | To show, measure and limit ads, and to prevent ad fraud | Google's servers |
-| Purchase records | Google Play Billing (when in-app purchases are offered) | To process and restore in-app purchases | Google's servers |
+| Purchase records (which item, when, order ID) | Google Play Billing | To process, verify and restore in-app purchases | Google's servers; the App keeps a record of what you own in your progress |
 
 We do not collect your email address, contacts, photos, precise location or any other personal information, and we never receive the copy of your progress held by Google Play Games. We do not sell personal data, and we do not share data with third parties other than the Google services named in this policy.
+
+The App reads your device's language and time zone on the device to show the game in your language and, if you own the Four Seasons design, to match the season where you are. This information is used only on your device and is not sent to us.
 
 ## How We Handle and Protect Your Data
 
 - **Local data stays on your device.** Your progress is saved in the App's private storage, which other apps cannot read, and the save file is encrypted with a key tied to your device.
 - **Cloud save is optional.** Progress is only copied to Google Play Games if you sign in. It is stored in your own Google Play Games account under Google's protection; we cannot read it.
 - **Data in transit is encrypted.** Data sent to Google Play Games, Google AdMob and Google Play Billing goes directly from your device to Google over encrypted connections (HTTPS/TLS). It never passes through servers of ours, because we do not operate any.
-- **Purchases are verified securely.** Purchases are handled by Google Play. We never see or store payment details.
-- **Minimal access.** The App only requests the permissions it needs to run, sync your progress and show ads (internet and network status, the advertising ID and, when purchases are offered, Google Play billing). It does not request access to your camera, microphone, contacts, files or location.
+- **Purchases are verified securely.** Purchases are handled by Google Play, and the App checks Google's signature on each purchase before delivering it. We never see or store payment details.
+- **Minimal access.** The App only requests the permissions it needs to run, sync your progress, show ads and sell in-app items (internet and network status, the advertising ID and Google Play billing). It does not request access to your camera, microphone, contacts, files or location.
 - **Third-party security.** Data held by Google is protected under Google's own security practices and [Privacy Policy](https://policies.google.com/privacy).
 
 ## Your Choices
 
-- **Ad consent:** you can review or change your ad consent at any time in the App under **Privacy & Ad Choices**.
+- **Ad consent:** you can review or change your ad consent at any time in the App: open the Settings board (the gear on the square) and tap **Ad choices**.
 - **Advertising ID:** you can reset or delete your advertising ID, or opt out of personalised ads, in your device's settings (**Settings → Google → Ads** or **Settings → Privacy → Ads**, depending on the device).
 - **Google Play Games:** signing in is optional; you can play without it. You can manage or delete your Play Games profile and the data games have saved in it from the Google Play Games app or your [Google Account](https://myaccount.google.com/).
-- **Deleting your data:** uninstalling the App or clearing its data deletes the progress stored on your device. To delete the cloud copy, delete this game's data from your Google Play Games account as above, or contact us and we will explain how.
+- **Deleting your data:** uninstalling the App or clearing its data deletes the progress stored on your device. To delete the cloud copy, delete this game's data from your Google Play Games account as above, or contact us and we will explain how. Your purchase history stays with your Google Play account under Google's policies.
 
 ## Advertising — Google AdMob
 
-The App uses **Google AdMob** to show ads: optional rewarded video ads (which you choose to watch, for example to shorten a wait) and full-screen ads between in-game days. To serve and measure ads, Google AdMob may collect and process data such as:
+The App uses **Google AdMob** to show **rewarded video ads only**: an ad plays only when you choose to watch one, for example to shorten a wait, to try a machine look for a day or to get a free stock refill. The App does not show ads you did not ask for. To serve and measure ads, Google AdMob may collect and process data such as:
 
 - Advertising identifiers (e.g., Android Advertising ID)
 - Device identifiers and device information
@@ -54,7 +56,15 @@ Sign-in and cloud save use **Google Play Games Services**. When you sign in, Goo
 
 ## Google Play Billing
 
-In-app purchases (such as removing the ads between days), when offered, are processed through **Google Play Billing**. We do not receive or store your payment card details; these are handled entirely by Google Play.
+Items in the App's shop, the **Boutique** (for example the Barista Pass, free skips, machine looks and place designs), are sold through **Google Play Billing**. Google processes the payment and tells the App which item you bought; we do not receive or store your payment card details, your name or your billing address.
+
+## Legal Bases (EEA and UK)
+
+Where the GDPR applies, the data described above is processed to provide the App you asked for (saving and syncing your progress, delivering purchases), on the basis of your consent for personalised advertising (which you can withdraw under **Ad choices**), and on the basis of legitimate interests for non-personalised ads, ad measurement and fraud prevention.
+
+## Your Rights
+
+Depending on where you live, you may have the right to access, correct or delete your personal data, to object to or restrict its processing, and to data portability. Because we do not hold your data on servers of our own, most requests are handled through the choices above or through Google, whose services hold the data. You can contact us at any time for help, and if you are in the EEA you can complain to your local data protection authority (in Ireland, the [Data Protection Commission](https://www.dataprotection.ie/)).
 
 ## Children's Privacy
 
