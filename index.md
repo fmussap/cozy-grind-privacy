@@ -53,7 +53,7 @@ For more information, see Google's [How Google uses information from sites or ap
 
 ## Google Play Age Signals
 
-On Google Play, where the law requires it (such as California and Brazil), the App asks Google Play's Age Signals service for your age range. It is used only on your device to show age-appropriate ads (for players under 18: non-personalised ads rated for their age), and it is never stored, sent to us or used for advertising profiling. Google may ask you to share your age range; you can decline. See Google's [Age Signals overview](https://support.google.com/googleplay/answer/16569691).
+On Google Play, where the law requires it (such as California and Brazil), the App asks Google Play's Age Signals service for your age range. It is used only on your device to show age-appropriate ads (for players under 18: non-personalised ads rated for their age), and it is never stored, sent to us or used for advertising profiling. Google may ask you to share your age range; you can decline. See Google's [Age Signals overview](https://developer.android.com/google/play/age-signals/overview).
 
 ## Google Play Games Services
 
