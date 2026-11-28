@@ -15,6 +15,7 @@ The App does not ask you to create an account with us and we do not run any serv
 | Game progress (coins, day, place, machines, courses, stock, recipes, stamp card, Boutique items, settings) | The App | To save your progress between sessions | On your device |
 | A copy of your game progress, your Play Games player ID and display name | Google Play Games Services (only if you sign in) | To sign you in and to sync your progress across your devices (cloud save) | Your Google Play Games account on Google's servers |
 | Advertising ID, device information, IP address, ad interactions | Google AdMob | To show, measure and limit ads, and to prevent ad fraud | Google's servers |
+| Your age range (only where the law requires it, such as California and Brazil) | Google Play Age Signals | To show age-appropriate ads | Only in the App's memory while it runs; never stored |
 | Purchase records (which item, when, order ID) | Google Play Billing | To process, verify and restore in-app purchases | Google's servers; the App keeps a record of what you own in your progress |
 
 We do not collect your email address, contacts, photos, precise location or any other personal information, and we never receive the copy of your progress held by Google Play Games. We do not sell personal data, and we do not share data with third parties other than the Google services named in this policy.
@@ -49,6 +50,10 @@ The App uses **Google AdMob** to show **rewarded video ads only**: an ad plays o
 Depending on your consent choices and region (including the EEA, the UK and some US states), AdMob may serve personalised or non-personalised ads. Where required by law (such as the GDPR), we show a consent message before ads so you can choose whether to allow personalised advertising.
 
 For more information, see Google's [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites) and [AdMob's data disclosure](https://support.google.com/admob/answer/6128543).
+
+## Google Play Age Signals
+
+On Google Play, where the law requires it (such as California and Brazil), the App asks Google Play's Age Signals service for your age range. It is used only on your device to show age-appropriate ads (for players under 18: non-personalised ads rated for their age), and it is never stored, sent to us or used for advertising profiling. Google may ask you to share your age range; you can decline. See Google's [Age Signals overview](https://support.google.com/googleplay/answer/16569691).
 
 ## Google Play Games Services
 
