@@ -1,6 +1,6 @@
 # Privacy Policy — Cozy Grind: Cafe Barista
 
-**Last updated:** November 28, 2026
+**Last updated:** December 8, 2026
 
 This Privacy Policy describes how Cozy Grind: Cafe Barista ("the App", "we", "us") handles information when you use the App. The App is published by AFnextgames, based in Ireland, which is responsible for the App's handling of your data.
 
@@ -22,6 +22,8 @@ We do not collect your email address, contacts, photos, precise location or any 
 
 The App reads your device's language and time zone on the device to show the game in your language and, if you own the Four Seasons design, to match the season where you are. This information is used only on your device and is not sent to us.
 
+If you allow notifications, the App schedules its reminders (a machine has arrived, a course is finished, a move is ready, and an occasional hello) on your device. They are created on the device, contain no personal data and send nothing to us or to anyone else. You can turn them off at any time in the App's Settings or in your device's settings.
+
 ## How We Handle and Protect Your Data
 
 - **Local data stays on your device.** Your progress is saved in the App's private storage, which other apps cannot read, and the save file is encrypted with a key tied to your device.
@@ -33,6 +35,7 @@ The App reads your device's language and time zone on the device to show the gam
 
 ## Your Choices
 
+- **Notifications:** notifications are optional; the App asks before sending any, and you can turn them off at any time from the Settings board or your device's settings.
 - **Ad consent:** you can review or change your ad consent at any time in the App: open the Settings board (the gear on the square) and tap **Ad choices**.
 - **Advertising ID:** you can reset or delete your advertising ID, or opt out of personalised ads, in your device's settings (**Settings → Google → Ads** or **Settings → Privacy → Ads**, depending on the device).
 - **Google Play Games:** signing in is optional; you can play without it. You can manage or delete your Play Games profile and the data games have saved in it from the Google Play Games app or your [Google Account](https://myaccount.google.com/).

@@ -1,6 +1,6 @@
 # Terms of Service — Cozy Grind: Cafe Barista
 
-**Last updated:** November 28, 2026
+**Last updated:** December 8, 2026
 
 These Terms of Service ("Terms") apply to your use of Cozy Grind: Cafe Barista ("the App"). The App is published by AFnextgames, based in Ireland ("we", "us"). By downloading or using the App, you agree to these Terms. If you do not agree, please do not use the App.
 
@@ -32,7 +32,7 @@ The App contains virtual items and progress, such as coins, stock, machines, cou
 - **Kinds of items.** The Boutique sells:
   - **items you keep**, such as machine looks, cup collections and place designs (Four Seasons, Festival Night), and the Opening Week Kit. They stay yours and can be switched on or off where the App allows;
   - **items you use**, such as free skips, Busy Season, a Week of Gifts and a Tip Jar payout. They are used up as described in the App;
-  - **the Barista Pass**, a one-time purchase that runs for 30 days from when you buy it and then ends. It **never renews and is not a subscription**: you are never charged again unless you buy it again. Rewards you have collected stay yours after it ends.
+  - **the Barista Pass**, a one-time purchase that you keep. It has **no time limit**: you complete its steps at your own pace. It **never renews and is not a subscription**, and it can only be bought once. Rewards you have collected stay yours.
 - No item is random: every item gives exactly what its description says.
 - Machine looks only change how a machine looks, except where the App says otherwise (owning the whole Vintage Collection adds 5% to tips).
 - Because the App delivers digital content immediately, by buying you ask us to deliver it straight away and you acknowledge that you lose the right to withdraw from the purchase once it is delivered, as permitted by EU consumer law. This does not affect your statutory rights if the content is faulty.
@@ -46,7 +46,7 @@ Your progress is saved on your device. If you sign in with **Google Play Games**
 - **If you do not sign in and you uninstall the App, clear its data or change phones, your progress is lost** and cannot be recovered by us.
 - If you sign in, your progress is restored from your Google Play Games account when you sign in again with the same account. Google Play Games is a Google service; we cannot recover progress that was never saved there or that you deleted from it.
 - **Items you keep** are tied to your Google Play account and are restored (with **Restore purchases** in the Boutique) when you reinstall the App with the same Google account.
-- **Items you use** and the Barista Pass's progress are saved as part of your progress. If you do not sign in to Google Play Games and you lose your progress, what they gave you is lost with it.
+- **Items you use** and your progress on the Barista Pass are saved as part of your progress. If you do not sign in to Google Play Games and you lose your progress, what they gave you is lost with it.
 
 ## 5. Advertising
 
